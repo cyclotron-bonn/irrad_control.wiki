@@ -1,1 +1,1 @@
-External hyperlinks, like `Python <http://www.python.org/>`_.
+`Home https://github.com/cyclotron-bonn/irrad_control/wiki`_.
