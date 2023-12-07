@@ -1,2 +1,72 @@
-bla
-^^^^^
+Installation
+============
+
+Prerequisites
+-------------
+
+``irrad_control`` requires Python >= 3.9 (3.9, 3.10 are tested). When installing using the ``install.sh`` script (see below), the current active Python environment is used to create a virtual environment.
+However, it is recommended to use a Python interpreter isolated from your system Python such as `Miniconda <https://conda.io/miniconda.html>`_. After installation, the included ``conda`` package manager
+allows to easily create new, isolated environments and activate them using the ``conda activate YourEnvName`` command.
+
+Install script
+--------------
+
+Download the `install.sh <./scripts/install.sh>`_ script, make it executable by typing ``chmod +x install.sh`` and run
+
+.. code-block:: bash
+
+   ./install.sh
+
+This will download ``irrad_control`` to the current directory, create a virtual Python envirnoment at ``.venv`` and install ``irrad_control`` in it.
+If you alrady have a copy of ``irrad_control`` (e.g. in your version control) you can point to it instead of downloading a new copy by passing the ``--ic_path`` flag
+
+.. code-block:: bash
+
+   ./install.sh --ic_path=/path/to/irrad_control
+
+If you want to install ``irrad_control`` without wanting the script to create a virtual environment for you (e.g. because you use your own isolated ``conda`` environment),
+pass the ``--no_venv`` flag to directly install into the active Python environment
+
+.. code-block:: bash
+
+   ./install.sh --no_venv
+
+To see an overview of options call ``./install --help``. The software is now available via
+
+.. code-block:: bash
+
+   irrad_control
+
+Manual installation
+-------------------
+
+To install ``irrad_control``, first clone the repository, then move into its root directory and run
+
+.. code-block:: bash
+
+   pip install -e .
+
+which installs into the activate Python envoronment in editable mode, allowing to make changes to the code if needed. The software is now available via
+
+.. code-block:: bash
+
+   irrad_control
+
+Quick Setup
+============
+
+The data acquisition and control of irradiation setup is done by one (or multiple) Raspberry Pi (RPi) server. Before first usage with `irrad_control`,
+each server RPi needs to be aware of the ``ssh key`` of the host PC. Therefore, copy the hosts ``ssh key`` to each RPi server via
+
+.. code-block::
+
+   ssh-copy-id pi@ip-address-of-rpi
+
+where ``ip-address-of-rpi`` is the IP address of the RPi within the network. In case you need to create a ``ssh key`` of the host PC first, you can do so by
+
+.. code-block::
+
+   ssh-keygen -b 2048 -t rsa
+
+After launching ``irrad_control``, you can perform a first-time-setup of the server by adding it via its IP address.
+The server is then automatically set up on first use with ``irrad_control``.
