@@ -1,7 +1,6 @@
-Home
-^^^^^^
+# Home
 
-`Home <https://github.com/cyclotron-bonn/irrad_control/wiki>`_
+[Home] (https://github.com/cyclotron-bonn/irrad_control/wiki>)
 
 Introduction
 ^^^^^^^^^^^^^^
