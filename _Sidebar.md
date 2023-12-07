@@ -2,14 +2,14 @@
 
 * [Home](https://github.com/cyclotron-bonn/irrad_control/wiki>)
 
-# Introduction
+# [Introduction](https://github.com/cyclotron-bonn/irrad_control/Introduction>)
 
-# Installation Guide
+# [Installation Guide](https://github.com/cyclotron-bonn/irrad_control/Installation_Guide>)
 
-# Examples
+# [Examples](https://github.com/cyclotron-bonn/irrad_control/Examples>)
 
-# Graphical User Interface
+# [Graphical User Interface](https://github.com/cyclotron-bonn/irrad_control/Graphical_User_Interface>)
 
-# API
+# [API](https://github.com/cyclotron-bonn/irrad_control/API>)
 
 
