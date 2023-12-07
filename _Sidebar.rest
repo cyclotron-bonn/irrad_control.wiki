@@ -1,8 +1,11 @@
 Home
 ^^^^^^
+
 `Home <https://github.com/cyclotron-bonn/irrad_control/wiki>`_
+
 Introduction
 ^^^^^^^^^^^^^^
+
 `Home <https://github.com/cyclotron-bonn/irrad_control/Introduction>`_
 Installation Guide
 ^^^^^^^^^
