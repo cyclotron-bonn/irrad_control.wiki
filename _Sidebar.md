@@ -4,4 +4,12 @@
 
 # Introduction
 
+# Installation Guide
+
+# Examples
+
+# Graphical User Interface
+
+# API
+
 
