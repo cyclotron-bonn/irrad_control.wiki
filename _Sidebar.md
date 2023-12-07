@@ -1,1 +1,1 @@
-[home]: https://github.com/cyclotron-bonn/irrad_control/wiki
+External hyperlinks, like `Python <http://www.python.org/>`_.
