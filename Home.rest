@@ -1,1 +1,20 @@
-Welcome to the *irrad_control* Wiki.
+``irrad_control`` is the control, data acquisition and analysis software, written in Python, of the `proton irradiation site <https://www.zyklotron.hiskp.uni-bonn.de/zyklo/experiments_cyclotron_EN.html#one>`_
+at the `Bonn isochronous cyclotron <https://www.zyklotron.hiskp.uni-bonn.de/zyklo/index_EN.html>`_, located at the Helmholtz Institut für Strahlen- und Kernphysik (`HISKP <https://www.hiskp.uni-bonn.de/>`_), of Bonn University.
+The software allows control and data acquisition of all relevant components of an irradiation setup and is designed to be easily adaptable for different setups.
+It consists of three main components
+
+- A graphical user interface (GUI) for data visualization and setup control
+- A (or multiple) server processes interfacing the hardware components of the setup 
+- An converter process, analysing and storing the data of all servers for visualization and setup feedback
+
+This design enables to run multiple irradiation setups from one, centralized, GUI-interface simultaneously.
+During irradiation, ion beam characteristics and radiation-related quantities such as primary or 1 MeV neutron equivalent fluence,
+total-ionizing dose as well as ion currents are monitored in real-time, allowing high-uniformity damage distributions.
+
+Conventionally, the an ``irrad_control`` server is hosted on a RaspberryPi (RPi) single-board computer, interfacing the setup components via Serial, I2C, etc.
+Scripts to setup such servers on RPis are integrated in ``irrad_control``.
+
+Data acquired during irradiations is stored in binary `HDF5 <https://www.pytables.org/>`_ files. The software furthermore provides a set of offline
+analysis methods for irradiation datasets which produce comprehensive plots.
+
+For a list of publications using ``irrad_control`` see `here <https://www.zyklotron.hiskp.uni-bonn.de/zyklo/publications_EN.html>`_ or in the `Publications` section below.
