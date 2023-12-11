@@ -6,6 +6,6 @@
 
 # [Graphical User Interface](https://github.com/cyclotron-bonn/irrad_control/wiki/Graphical-User-Interface)
 
-# [API](https://github.com/cyclotron-bonn/irrad_control/wiki/API)
+# [Offline Analysis](https://github.com/cyclotron-bonn/irrad_control/wiki/Offline-Analysis)
 
 
