@@ -1,4 +1,5 @@
 
 
+.. image:: https://github.com/cyclotron-bonn/irrad_control/assets/94974239/408a838d-1739-470b-bfe3-52db356ab210
 
-^^^^^
+.. image:: https://github.com/cyclotron-bonn/irrad_control/assets/94974239/5c62a827-e5a7-4369-b0e2-f278f68d01eb
