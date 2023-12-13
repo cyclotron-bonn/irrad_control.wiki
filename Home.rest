@@ -18,3 +18,15 @@ Data acquired during irradiations is stored in binary `HDF5 <https://www.pytable
 analysis methods for irradiation datasets which produce comprehensive plots.
 
 For a list of publications using ``irrad_control`` see `here <https://www.zyklotron.hiskp.uni-bonn.de/zyklo/publications_EN.html>`_ or in the `Publications` section below.
+
+
+Publications
+============
+
+Publications related to the proton irradiation site can be found below. If you are publishing results obtained by performing
+irradiations or test beams at the proton irradiation site at Bonn university, please cite a suitable publication.
+
+* 2022
+
+    #. `D. Sauerland, R. Beck, J. Dingfelder, P.D. Eversheim, and P. Wolf, “Proton Irradiation Site for Si-Detectors at the Bonn Isochronous Cyclotron”, in Proc. IPAC'22, Bangkok, Thailand, Jun. 2022, pp. 130-132. doi:10.18429/JACoW-IPAC2022-MOPOST030 <https://ipac2022.vrws.de/papers/mopost030.pdf>`_
+    #. `D. Sauerland, R. Beck, J. Dingfelder, P.D. Eversheim, and P. Wolf, “Proton Irradiation Site for High-Uniformity Radiation Hardness Tests of Silicon Detectors at the Bonn Isochronous Cyclotron”, in Proc. Cyclotrons'22, Beijing, China, Dec. 2022, PREPRINT <https://www.zyklotron.hiskp.uni-bonn.de/zyklo/sources/proceedings/MOBO03.pdf>`_) 
