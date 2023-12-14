@@ -1,5 +1,34 @@
+Setting up the irradiation and checking its progress is done with a GUI which can be started by typing
 
+.. code-block:: bash
+
+   irrad_control
+
+If you want to use a simplified version for tuning the beam to the irradiation site set the ``--monitor`` flag
+
+.. code-block:: bash
+
+   irrad_control --monitor
+
+Both feature the same interface with the usual execution having more features. So any explanation given now is applicable to both.
+
+
+Setup
+======
+When launching the GUI you are greeted by the setup screen.
+Here you must first choose where to save your output files or if you want to dump them (e.g. when using the ``--monitor`` flag).
+The ``logging level`` can also be adjusted depending on the information depth you want to see.
+Next, you have to choose a server already added or add a new server from which to access the irradiation setup. In the given example there is only one server available.
+
+After selecting a server its setup becomes available. Here you can select the readout device, plug in recent beam parameters and the irradiation settings. These (may) have to be newly set for every irradiation.
+
+When everything is set up hit ``start session``.
+This will also change the layout of this tab and give you control over the irradiation itself.
 
 .. image:: https://github.com/cyclotron-bonn/irrad_control/assets/94974239/408a838d-1739-470b-bfe3-52db356ab210
+
+Control
+========
+After starting the session the control tab is selectable. Here you can adjust the position of the Scan Stage, Scan Table Stage and External Cup Stage. One has to be careful not to make the stages collide when moving them especially when not selecting every stage for control in the beginning (e.g. when assuming that one is already at the irradiation position).
 
 .. image:: https://github.com/cyclotron-bonn/irrad_control/assets/94974239/5c62a827-e5a7-4369-b0e2-f278f68d01eb
